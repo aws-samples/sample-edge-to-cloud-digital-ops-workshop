@@ -22,7 +22,7 @@
     "@smithy/signature-v4": "^5.0.0",
     "@aws-crypto/sha256-js": "^5.2.0",
     "@influxdata/influxdb-client": "^1.35.0",
-    "ws": "^8.18.1"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
